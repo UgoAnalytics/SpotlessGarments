@@ -1,0 +1,7 @@
+{
+  "name": "Spotless Garment 301 - Relationship Matters",
+  "description": "A countdown and registration application for the transformative youth event hosted by Ikwerre District Youth Ministry.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
